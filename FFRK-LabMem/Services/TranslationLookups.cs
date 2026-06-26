@@ -88,6 +88,7 @@ namespace FFRK_LabMem.Services
             { "【迷宮】ハシュマリム", "Hashmal" },
             { "【迷宮】ヘルハウス", "Hell House" },
             { "【迷宮】イフリート＆シヴァ", "Ifrit & Shiva" },
+            { "【迷宮】イフリート&シヴァ", "Ifrit & Shiva" },
             { "【迷宮】皇国兵x3", "Imperial Soldier" },
             { "【迷宮】鉄巨人", "Iron Giant" },
             { "【迷宮】キングベヒーモス", "King Behemoth" },
