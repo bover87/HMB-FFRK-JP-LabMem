@@ -64,6 +64,7 @@ namespace FFRK_LabMem.Services
             { "【迷宮】バクライリュウ", "Diepvern" },
             { "【迷宮】ドレッドノート", "Dreadnought" },
             { "【迷宮】ダイスダーグ", "Dycedarg" },
+            { "【迷宮】アースドラゴン", "Earth Dragon" },
             { "【迷宮】エキドナ", "Echidna" },
             { "【迷宮】エルヴィオレ", "Elvoret" },
             { "【迷宮】エンキ＆エンリル", "Enki & Enlil" },
