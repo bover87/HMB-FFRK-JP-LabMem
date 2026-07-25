@@ -115,8 +115,12 @@ namespace FFRK_LabMem.Services
             heroName = heroName.Replace("(", string.Empty);
             heroName = heroName.Replace(")", string.Empty);
 
-            // Check if user's name has a realm in their name (e.g. the Cids) and re-add it
+            // Check if hero's name has stripped characters in their name other than a realm designation
             if (name.Contains("レッドXIII")) heroName = "レッドXIII";
+            if (name.Contains("セシル(暗黒騎士)")) heroName = "セシル(暗黒騎士)";
+            if (name.Contains("セシル(パラディン)")) heroName = "セシル(パラディン)";
+
+            // Check if hero's name has a realm in their name (e.g. the Cids) and re-add it
             else if (s.Contains("("))
             {
                 heroName = heroName + "(" + s.Split('(', ')')[1] + ")";
