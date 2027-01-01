@@ -10,6 +10,7 @@ using System.Text;
 using System.Threading.Tasks;
 using FFRK_Machines;
 using static FFRK_LabMem.Services.TranslationLookups;
+using System.Drawing;
 
 namespace FFRK_LabMem.Services
 {
@@ -117,8 +118,8 @@ namespace FFRK_LabMem.Services
 
             // Check if hero's name has stripped characters in their name other than a realm designation
             if (name.Contains("レッドXIII")) heroName = "レッドXIII";
-            if (name.Contains("セシル(暗黒騎士)")) heroName = "セシル(暗黒騎士)";
-            if (name.Contains("セシル(パラディン)")) heroName = "セシル(パラディン)";
+            else if (name.Contains("セシル(暗黒騎士)")) heroName = "セシル(暗黒騎士)";
+            else if (name.Contains("セシル(パラディン)")) heroName = "セシル(パラディン)";
 
             // Check if hero's name has a realm in their name (e.g. the Cids) and re-add it
             else if (s.Contains("("))

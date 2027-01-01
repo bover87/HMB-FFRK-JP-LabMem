@@ -435,7 +435,8 @@ namespace FFRK_LabMem.Services
             { "ビッグス", "Biggs" },
             { "ウェッジ", "Wedge" },
             { "Dr.モグ", "Dr. Mog" },
-            { "シャドウスミス", "Shadowsmith" }
+            { "シャドウスミス", "Shadowsmith" },
+            { "ネミングウェイ", "Namingway" }
         };
 
         public static readonly Dictionary<String, String> MoteTypes = new Dictionary<String, String>()
